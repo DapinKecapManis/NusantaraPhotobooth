@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nusantara Photobooth — Koran Tempo Doeloe</title>
+    <meta
+      name="description"
+      content="Photobooth online dengan 10 bingkai halaman depan koran tempo doeloe Nusantara. Ambil beberapa foto sekaligus video live 2-3 detik, lalu pilih frame favoritmu."
+    />
+    <meta property="og:title" content="Nusantara Photobooth — Koran Tempo Doeloe" />
+    <meta
+      property="og:description"
+      content="Ambil foto sekaligus video live loop 2-3 detik, lalu cetak ke 10 bingkai koran tempo doeloe Nusantara."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,700;0,6..96,900;1,6..96,700;1,6..96,900&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=UnifrakturMaguntia&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=3" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <!-- ==================== NAVBAR ==================== -->
+      <header class="site-header">
+        <div class="header-inner">
+          <a href="#beranda" class="brand-wordmark" data-nav="landing">Nusantara Photobooth</a>
+          <nav class="site-nav" aria-label="Navigasi utama">
+            <a href="#cara-pakai" class="nav-link" data-scroll="cara-pakai">Cara Pakai</a>
+            <a href="#koleksi-frame" class="nav-link" data-scroll="koleksi-frame">Koleksi Frame</a>
+          </nav>
+          <button type="button" class="btn btn-primary header-cta" data-action="start-camera">
+            Mulai Foto
+          </button>
+        </div>
+      </header>
+
+      <!-- ==================== VIEW 1: WEB UTAMA (LANDING) ==================== -->
+      <main id="view-landing" class="view view-landing active">
+        <section class="hero-section">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow">Photobooth &amp; Live Video Koran</p>
+              <h1 class="hero-title">Foto dulu tanpa ribet, pilih frame koran belakangan.</h1>
+              <p class="hero-desc">
+                Ambil hingga empat potret bersih lewat kamera—setiap jepretan otomatis merekam
+                foto sekaligus video live 2,5 detik. Setelah selesai, pilih pose terbaik dan cetak
+                ke sepuluh bingkai koran tempo doeloe Nusantara.
+              </p>
+              <div class="hero-actions">
+                <button type="button" class="btn btn-primary btn-lg" data-action="start-camera">
+                  Mulai Foto
+                </button>
+                <a href="#koleksi-frame" class="btn btn-ghost btn-lg" data-scroll="koleksi-frame">
+                  Lihat 10 Frame
+                </a>
+              </div>
+              <div class="hero-meta">
+                <span>10 Desain Koran</span>
+                <span aria-hidden="true">·</span>
+                <span>Foto + Live Video Loop</span>
+                <span aria-hidden="true">·</span>
+                <span>Tanpa Login</span>
+              </div>
+            </div>
+
+            <div class="hero-showcase">
+              <div class="paper-stage">
+                <canvas
+                  id="hero-preview-canvas"
+                  width="900"
+                  height="1200"
+                  class="newspaper-canvas hero-paper-canvas"
+                  aria-label="Contoh hasil bingkai koran Nusantara Photobooth"
+                ></canvas>
+                <div class="showcase-caption">
+                  <span id="hero-caption-label">Bandung · SnapManner</span>
+                  <div class="showcase-switcher" id="hero-frame-switcher" aria-label="Ganti contoh frame"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="cara-pakai" class="steps-section">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Cara Pakai</p>
+              <h2 class="section-title">Tiga langkah cepat, dua hasil sekaligus</h2>
+            </div>
+            <div class="steps-grid">
+              <article class="step-item">
+                <span class="step-num">01</span>
+                <h3 class="step-title">Buka kamera &amp; pose beberapa kali</h3>
+                <p class="step-desc">
+                  Kamera tampil bersih tanpa bingkai agar kamu bebas berpose. Ambil hingga 4 jepretan—masing-masing otomatis menyimpan foto dan video live 2,5 detik.
+                </p>
+              </article>
+              <article class="step-item">
+                <span class="step-num">02</span>
+                <h3 class="step-title">Pilih foto &amp; frame koran</h3>
+                <p class="step-desc">
+                  Di halaman studio, pilih foto terbaik untuk slot utama (dan slot kedua pada frame dua foto), ganti 10 desain koran, serta atur filter.
+                </p>
+              </article>
+              <article class="step-item">
+                <span class="step-num">03</span>
+                <h3 class="step-title">Unduh foto &amp; live video loop</h3>
+                <p class="step-desc">
+                  Simpan keduanya secara terpisah: gambar koran PNG resolusi tinggi dan video pendek berulang (loop) berisi momen live langsung di dalam koran.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="koleksi-frame" class="frames-section">
+          <div class="container">
+            <div class="section-head section-head-row">
+              <div>
+                <p class="eyebrow">Koleksi Bingkai</p>
+                <h2 class="section-title">10 edisi koran tempo doeloe</h2>
+              </div>
+              <p class="section-note">Klik kartu untuk langsung membuka kamera dan memakai frame tersebut sebagai pilihan awal di studio.</p>
+            </div>
+            <div id="frames-gallery" class="frames-grid"></div>
+          </div>
+        </section>
+
+        <footer class="site-footer">
+          <div class="container footer-inner">
+            <div class="footer-brand">
+              <span class="footer-logo">Nusantara Photobooth</span>
+              <span class="footer-copy">Semua pemrosesan foto &amp; video live berlangsung di perangkatmu</span>
+            </div>
+            <div class="footer-links">
+              <a href="#cara-pakai" data-scroll="cara-pakai">Cara Pakai</a>
+              <a href="#koleksi-frame" data-scroll="koleksi-frame">Koleksi Frame</a>
+              <button type="button" class="footer-cta-link" data-action="start-camera">Mulai Foto</button>
+            </div>
+          </div>
+        </footer>
+      </main>
+
+      <!-- ==================== VIEW 2: KAMERA BERSIH (TANPA FRAME) ==================== -->
+      <section id="view-camera" class="view view-camera" aria-label="Kamera pemotretan bersih">
+        <div class="container camera-shell">
+          <div class="camera-topbar">
+            <button type="button" class="btn-back" data-action="go-home">← Beranda</button>
+            <div class="camera-step-meta">
+              <span class="camera-step-title">Sesi Pemotretan</span>
+              <span class="camera-shot-count" id="camera-shot-counter">0 / 4 Foto</span>
+            </div>
+            <button
+              type="button"
+              id="btn-proceed-studio"
+              class="btn btn-primary btn-sm"
+              disabled
+            >
+              Lanjut Pilih Frame →
+            </button>
+          </div>
+
+          <div id="camera-alert" class="camera-alert hidden" role="alert">
+            <div class="camera-alert-body">
+              <p class="camera-alert-title">Izin kamera belum tersedia</p>
+              <p class="camera-alert-text" id="camera-alert-message">
+                Izinkan akses kamera pada peramban agar wajahmu tampil langsung, atau pakai 4 foto contoh untuk tetap mencoba seluruh frame koran dan hasil live video.
+              </p>
+            </div>
+            <div class="camera-alert-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="btn-retry-camera">Coba Lagi</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="btn-use-samples">Pakai Foto Contoh</button>
+            </div>
+          </div>
+
+          <div class="camera-stage-grid">
+            <!-- Viewfinder Bersih Tanpa Frame -->
+            <div class="viewfinder-column">
+              <div class="viewfinder-box" id="viewfinder-box">
+                <video
+                  id="webcam-video"
+                  playsinline
+                  muted
+                  autoplay
+                  class="viewfinder-video"
+                ></video>
+                <img
+                  id="sample-viewfinder-img"
+                  class="viewfinder-video hidden"
+                  alt="Pratinjau foto contoh"
+                />
+                <div id="viewfinder-empty" class="viewfinder-empty hidden">
+                  <p>Menunggu akses kamera…</p>
+                </div>
+
+                <div id="countdown-overlay" class="countdown-overlay hidden" aria-live="polite">
+                  <span id="countdown-number" class="countdown-number">3</span>
+                </div>
+
+                <div id="shutter-flash" class="shutter-flash" aria-hidden="true"></div>
+
+                <div id="recording-badge" class="recording-badge hidden" aria-live="polite">
+                  <span class="rec-dot" aria-hidden="true"></span>
+                  <span id="recording-label">Merekam Live…</span>
+                </div>
+              </div>
+
+              <!-- Kontrol Kamera Langsung (tanpa pilihan Foto/Video, otomatis keduanya) -->
+              <div class="camera-toolbar">
+                <div class="timer-group">
+                  <span class="toolbar-label">Timer</span>
+                  <div id="timer-controls" class="segmented-control" role="group" aria-label="Pilih timer"></div>
+                </div>
+
+                <button type="button" id="btn-shutter" class="btn-shutter" aria-label="Ambil foto dan video live">
+                  <span class="shutter-inner"></span>
+                  <span class="shutter-label" id="shutter-label">Ambil Foto</span>
+                </button>
+
+                <div class="camera-util-btns">
+                  <button type="button" id="btn-toggle-mirror" class="btn btn-subtle btn-sm">
+                    Cermin: On
+                  </button>
+                  <button type="button" id="btn-flip-camera" class="btn btn-subtle btn-sm hidden">
+                    Putar Kamera
+                  </button>
+                </div>
+              </div>
+
+              <p class="camera-hint">
+                Timer selalu aktif (3s / 5s / 10s)—3 detik terakhir sebelum jepret otomatis merekam <strong>foto</strong> sekaligus <strong>video live loop</strong>.
+              </p>
+            </div>
+
+            <!-- Panel Hasil Jepretan Sementara (1..4) -->
+            <aside class="shots-panel" aria-label="Daftar hasil jepretan">
+              <div class="shots-panel-head">
+                <span class="panel-label">Hasil Jepretan</span>
+                <button type="button" id="btn-clear-shots" class="link-reset hidden">Hapus Semua</button>
+              </div>
+              <div id="shot-slots-grid" class="shot-slots-grid"></div>
+              <button
+                type="button"
+                id="btn-proceed-studio-side"
+                class="btn btn-primary btn-lg w-full"
+                disabled
+              >
+                Lanjut Pilih Frame →
+              </button>
+              <p class="shots-tip">
+                Ambil minimal 1 foto (maksimal 4) agar kamu leluasa memilih pose terbaik saat menyusun halaman koran.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 3: STUDIO PILIH FRAME & HASIL (FOTO + LIVE VIDEO) ==================== -->
+      <section id="view-studio" class="view view-studio" aria-label="Studio pilih frame dan hasil unduhan">
+        <div class="container studio-shell">
+          <div class="studio-topbar">
+            <div>
+              <button type="button" class="btn-back" data-action="back-to-camera">← Foto Ulang</button>
+              <h2 class="studio-title" id="studio-frame-title">BANDUNG</h2>
+              <p class="studio-subtitle" id="studio-frame-meta">SnapManner · 2 Slot Foto · Hitam-Putih</p>
+            </div>
+            <div class="studio-output-tabs segmented-control" role="tablist" aria-label="Pilih pratinjau hasil">
+              <button
+                type="button"
+                role="tab"
+                id="tab-output-photo"
+                class="seg-btn active"
+                data-output-tab="photo"
+                aria-selected="true"
+              >
+                Foto
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-output-video"
+                class="seg-btn"
+                data-output-tab="video"
+                aria-selected="false"
+              >
+                Live Video
+              </button>
+            </div>
+          </div>
+
+          <div class="studio-workspace">
+            <!-- Panel Kiri: Pilih Bingkai Koran (di bawah preview pada HP) -->
+            <aside class="studio-frames-panel" aria-label="Pilih desain frame koran">
+              <p class="panel-label">Pilih Frame (10)</p>
+              <div id="studio-frame-list" class="studio-frame-list"></div>
+            </aside>
+
+            <!-- Tengah: Preview Koran 3:4 (Statik Foto atau Live Video Loop) -->
+            <div class="studio-preview-column">
+              <div class="studio-canvas-wrap">
+                <canvas
+                  id="studio-canvas"
+                  width="900"
+                  height="1200"
+                  class="newspaper-canvas studio-canvas"
+                  aria-label="Pratinjau halaman koran"
+                ></canvas>
+                <div id="live-mode-indicator" class="live-mode-indicator hidden">
+                  <span class="live-ring" aria-hidden="true"></span>
+                  <span>Live Loop</span>
+                </div>
+              </div>
+              <button type="button" id="btn-color-toggle" class="color-toggle" role="switch" aria-checked="false">
+                <span class="color-switch" aria-hidden="true"></span>
+                <span>Foto Berwarna</span>
+              </button>
+              <p class="color-toggle-note" id="color-toggle-note" aria-live="polite">Hanya fotomu yang diberi warna.</p>
+              <p class="preview-hint" id="studio-preview-hint">
+                Pratinjau persis sama dengan file yang akan diunduh (rasio 3:4).
+              </p>
+            </div>
+
+            <!-- Kanan: Pilih Pose ke Slot, Filter & Unduh 2 Hasil -->
+            <aside class="studio-controls-panel" aria-label="Pengaturan foto dan unduhan">
+              <div class="control-block">
+                <span class="panel-label">Pilih Foto Utama</span>
+                <div id="slot-primary-picker" class="shot-picker-row"></div>
+              </div>
+
+              <div class="control-block hidden" id="slot-secondary-block">
+                <span class="panel-label">Pilih Foto Kedua</span>
+                <div id="slot-secondary-picker" class="shot-picker-row"></div>
+              </div>
+
+              <div class="control-block">
+                <span class="panel-label">Filter Koran</span>
+                <div id="studio-filter-controls" class="segmented-control" role="group" aria-label="Pilih filter"></div>
+              </div>
+
+              <div class="control-block control-downloads">
+                <span class="panel-label">Simpan Hasil (2 Format)</span>
+                <button type="button" id="btn-download-photo" class="btn btn-primary btn-lg w-full">
+                  Unduh Foto (PNG)
+                </button>
+                <button type="button" id="btn-download-video" class="btn btn-ghost btn-lg w-full">
+                  Unduh Live Video
+                </button>
+                <div id="video-render-status" class="render-status hidden" aria-live="polite">
+                  <div class="render-bar">
+                    <div id="video-render-fill" class="render-bar-fill"></div>
+                  </div>
+                  <span id="video-render-label">Menyusun video live loop…</span>
+                </div>
+                <div class="studio-nav-row">
+                  <button type="button" class="btn btn-subtle btn-sm" data-action="back-to-camera">
+                    Foto Ulang
+                  </button>
+                  <button type="button" class="btn btn-subtle btn-sm" data-action="go-home">
+                    Beranda
+                  </button>
+                </div>
+                <p class="download-note">
+                  Live Video otomatis menggabungkan gerakan kamera 2,5 detik langsung di dalam bingkai koran dan diputar berulang.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script defer src="app.js?v=3"></script>
+    <script type="module" src="hero3d.js?v=3"></script>
+  </body>
+</html>
